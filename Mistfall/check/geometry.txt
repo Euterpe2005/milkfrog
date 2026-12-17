@@ -1,0 +1,18 @@
+Push begins at 0.000 deg and reaches 98.400 deg, peak speed 33.3327 deg/s
+Near vine vertices within the first 2.8 units of the grip view, frames 406-497: 0
+Door assembly fully outside the left camera plane from 759 through 828
+cloudsea 1993 trunks, largest base contact error 0.0000088
+gardenlake 981 trunks, largest base contact error 0.0000059
+lake 1863 trunks, largest base contact error 0.0000073
+market 797 trunks, largest base contact error 0.0000062
+pilgrimage 1967 trunks, largest base contact error 0.0000065
+soundings 1152 trunks, largest base contact error 0.0000089
+Total confirmed terrain intersections 8753
+City pitch down 7.4 to 27.5 degrees, angular speed peak 5.797 deg/s, min speed 1.8808
+Garden pitch down 50.1 to 58.7 degrees, angular speed peak 10.406 deg/s, min speed 0.5716
+Temple pitch down -9.7 to 34.0 degrees, angular speed peak 21.771 deg/s, min speed 2.6236
+Cloud sea and return pitch down -23.9 to 33.2 degrees, angular speed peak 11.514 deg/s, min speed 0.4923
+Steepest camera pitch down 58.66 degrees at frame 5665
+Whale tracking largest frame-to-frame angular speed change 0.0903 deg/s at frame 8323
+Highest koi vertex 2.943986, nominal pond height 2.95, closest sampled separation 0.020471 at frame 5710
+Scene checks complete

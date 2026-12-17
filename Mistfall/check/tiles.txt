@@ -1,0 +1,49 @@
+Decoded 9288 frames, 2304 tiles per frame, limited-range 8-bit Y, Cb and Cr.
+Coverage measures tiles overshooting both neighbours by >6 luma or >3 chroma values, in one direction.
+Median gives the peak shared shift. Negative or zero values indicate no shared pulse.
+Neighbour distance 1 frame(s)
+  Film 49 9240
+    Y    4.384% at 1568 +   maximum median -0.016
+    Cb   4.774% at 1324 -   maximum median +0.000
+    Cr   3.342% at 1601 +   maximum median +0.000
+  Push 313 600
+    Y    4.123% at 0383 +   maximum median -0.266
+    Cb   3.776% at 0384 -   maximum median -0.125
+    Cr   2.951% at 0388 +   maximum median -0.125
+  First whale 742 1044
+    Y    1.649% at 1038 +   maximum median -0.266
+    Cb   1.042% at 0903 -   maximum median -0.125
+    Cr   0.998% at 0752 +   maximum median -0.125
+  Pod 7441 9042
+    Y    0.347% at 8137 -   maximum median -0.062
+    Cb   0.521% at 8183 -   maximum median -0.062
+    Cr   0.477% at 9009 +   maximum median -0.062
+  Match 8443 8496
+    Y    0.347% at 8495 +   maximum median -0.109
+    Cb   0.304% at 8496 -   maximum median -0.062
+    Cr   0.087% at 8490 -   maximum median -0.062
+  Frames above 10 percent of tiles 0
+Neighbour distance 2 frame(s)
+  Film 49 9240
+    Y   15.148% at 0383 +   maximum median -0.031
+    Cb  13.281% at 0384 -   maximum median +0.000
+    Cr  12.457% at 0392 +   maximum median +0.000
+  Push 313 600
+    Y   15.148% at 0383 +   maximum median -0.438
+    Cb  13.281% at 0384 -   maximum median -0.188
+    Cr  12.457% at 0392 +   maximum median -0.250
+  First whale 742 1044
+    Y    5.208% at 1044 +   maximum median -0.438
+    Cb   3.255% at 1039 -   maximum median -0.188
+    Cr   2.821% at 0752 +   maximum median -0.188
+  Pod 7441 9042
+    Y    0.781% at 8841 +   maximum median -0.156
+    Cb   1.128% at 8840 -   maximum median -0.062
+    Cr   0.694% at 8840 +   maximum median -0.062
+  Match 8443 8496
+    Y    0.608% at 8489 +   maximum median -0.203
+    Cb   1.085% at 8490 -   maximum median -0.125
+    Cr   0.304% at 8488 +   maximum median -0.062
+  Frames above 10 percent of tiles 20
+  Review frames 375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394
+Tile review complete

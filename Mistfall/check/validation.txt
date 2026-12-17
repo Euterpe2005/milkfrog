@@ -1,0 +1,110 @@
+00:00.562  blend            | Read blend: "D:\code\milkfrog\Mistfall.blend"
+9288 True
+D:\code\milkfrog\Mistfall\validate.py:14: DeprecationWarning: 'SoundStrip.frame_final_duration' is expected to be removed in Blender 6.0
+  print(S.sequence_editor.strips[0].frame_final_duration,S.sequence_editor.strips[0].sound.packed_file is not None,flush=True)
+D:\code\milkfrog\Mistfall\validate.py:30: DeprecationWarning: 'SoundStrip.frame_final_duration' is expected to be removed in Blender 6.0
+  assert S.sequence_editor.strips[0].frame_final_duration==S.frame_end
+Cranes 48 with paired strokes
+Koi 3 with tail and fin poses
+Orrery 5 independent meridians
+Camera beats 44 frame rate 48 resolution 3840 2160
+Whale 138921 points 18 deformation poses
+1 01   Into the hollow camera offset 0.0 skin False grip True key 0.0
+71 01   Into the hollow camera offset 0.0 skin False grip True key 0.0
+132 01   Into the hollow camera offset 1e-06 skin False grip True key 0.0
+196 01   Into the hollow camera offset 0.0 skin False grip True key 0.0
+258 01   Into the hollow camera offset 0.0 skin False grip True key 0.0
+306 01   Into the hollow camera offset 5e-06 skin False grip True key 0.0
+312 01   Into the hollow camera offset 0.0 skin False grip True key 0.0
+343 Pollen | The guide camera offset 0.0 skin False grip True key 0.0
+405 Pollen | The guide camera offset 0.0 skin False grip True key 0.0
+406 02   Touch camera offset 0.0 skin True grip False key 0.0
+437 02   Touch camera offset 0.0 skin True grip False key 310.0
+458 02   Touch camera offset 0.0 skin True grip False key 520.0
+478 02   Touch camera offset 0.0 skin True grip False key 720.0
+490 02   Touch camera offset 0.0 skin True grip False key 840.0
+497 02   Touch camera offset 0.0 skin True grip False key 910.0
+498 03   First light camera offset 0.0 skin False grip True key 910.0
+601 03   First light camera offset 0.0 skin False grip True key 910.0
+740 04   Beyond the clouds camera offset 0.0 skin False grip True key 910.0
+774 04   Beyond the clouds camera offset 0.0 skin False grip True key 910.0
+827 04   Beyond the clouds camera offset 0.0 skin False grip True key 910.0
+828 Aerial approach camera offset 0.0 skin False grip True key 910.0
+843 Aerial approach camera offset 2e-06 skin False grip True key 910.0
+908 Aerial approach camera offset 0.0 skin False grip True key 910.0
+945 Aerial approach camera offset 0.0 skin False grip True key 910.0
+986 Aerial approach camera offset 0.0 skin False grip True key 910.0
+1012 Aerial approach camera offset 0.0 skin False grip True key 910.0
+1117 At the spillway camera offset 0.0 skin False grip True key 910.0
+1169 At the spillway camera offset 0.0 skin False grip True key 910.0
+1285 Beyond the bridge camera offset 0.0 skin False grip True key 910.0
+1300 Beyond the bridge camera offset 8e-06 skin False grip True key 910.0
+1396 Beyond the bridge camera offset 3e-06 skin False grip True key 910.0
+1453 Barges at first light camera offset 1e-06 skin False grip True key 910.0
+1609 Climb to the citadel camera offset 0.0 skin False grip True key 910.0
+1623 Climb to the citadel camera offset 3e-06 skin False grip True key 910.0
+1844 Climb to the citadel camera offset 0.0 skin False grip True key 910.0
+1845 Lanterns over the palace camera offset 0.0 skin False grip True key 910.0
+2004 Lanterns over the palace camera offset 2e-06 skin False grip True key 910.0
+2053 High oblique over the lotus city camera offset 0.0 skin False grip True key 910.0
+2400 High oblique over the lotus city camera offset 0.0 skin False grip True key 910.0
+2401 Vermilion sails camera offset 0.0 skin True grip True key 910.0
+2633 Silk and rigging camera offset 0.0 skin True grip True key 910.0
+2833 Beyond the flotilla camera offset 0.0 skin True grip True key 910.0
+3073 The meridian camera offset 0.0 skin True grip True key 910.0
+3265 Celestial instrument camera offset 0.0 skin True grip True key 910.0
+3517 Fleet under the observatory camera offset 0.0 skin True grip True key 910.0
+3744 Fleet under the observatory camera offset 0.0 skin True grip True key 910.0
+3745 Festival of light camera offset 0.0 skin True grip True key 910.0
+3985 Under the crossing camera offset 0.0 skin True grip True key 910.0
+4201 The painted town camera offset 0.0 skin True grip True key 910.0
+4465 Paper and flame camera offset 0.0 skin True grip True key 910.0
+4561 Paper and flame camera offset 0.0 skin True grip True key 910.0
+4621 Following the lanterns camera offset 0.0 skin True grip True key 910.0
+4897 Lotus pond camera offset 0.0 skin True grip True key 910.0
+5065 Damselfly camera offset 0.0 skin True grip True key 910.0
+5281 Falling petals camera offset 0.0 skin True grip True key 910.0
+5461 Cherry bough camera offset 0.0 skin True grip True key 910.0
+5665 Koi in moonlight camera offset 0.0 skin True grip True key 910.0
+5689 Koi in moonlight camera offset 0.0 skin True grip True key 910.0
+5788 Koi in moonlight camera offset 2e-06 skin True grip True key 910.0
+5857 Moon garden camera offset 0.0 skin True grip True key 910.0
+6097 The thousand steps camera offset 0.0 skin True grip True key 910.0
+6349 Split current camera offset 0.0 skin True grip True key 910.0
+6577 The threshold camera offset 0.0 skin True grip True key 910.0
+6817 Stone stairs camera offset 0.0 skin True grip True key 910.0
+6949 Cliff temple camera offset 0.0 skin True grip True key 910.0
+7141 Sanctuary camera offset 0.0 skin True grip True key 910.0
+7273 Above the gilded roof camera offset 0.0 skin True grip True key 910.0
+7441 Sea of clouds camera offset 0.0 skin True grip True key 910.0
+7544 Sea of clouds camera offset 1e-06 skin True grip True key 910.0
+7685 Sea of clouds camera offset 0.0 skin True grip True key 910.0
+7705 Breaching camera offset 0.0 skin True grip True key 910.0
+7826 Breaching camera offset 0.0 skin True grip True key 910.0
+7897 Breaching camera offset 0.0 skin True grip True key 910.0
+7921 Across the cloud bank camera offset 0.0 skin True grip True key 910.0
+8171 Across the cloud bank camera offset 0.0 skin True grip True key 910.0
+8173 Into the sun camera offset 0.0 skin True grip True key 910.0
+8399 Into the sun camera offset 0.0 skin True grip True key 910.0
+8444 Into the sun camera offset 0.0 skin True grip True key 910.0
+8445 Leviathan | Passage camera offset 0.0 skin False grip True key 910.0
+8446 Leviathan | Passage camera offset 0.009807 skin False grip True key 910.0
+8456 Leviathan | Passage camera offset 1.6e-05 skin False grip True key 910.0
+8473 Leviathan | Passage camera offset 0.0 skin False grip True key 910.0
+8601 In the wake of the giant camera offset 0.0 skin False grip True key 910.0
+8680 In the wake of the giant camera offset 2e-06 skin False grip True key 910.0
+8809 Pilgrim | Scale camera offset 0.0 skin False grip True key 910.0
+8924 Pilgrim | Scale camera offset 1e-06 skin False grip True key 910.0
+9072 Pilgrim | Scale camera offset 0.0 skin False grip True key 910.0
+9073 05   Still in wonder camera offset 0.0 skin False grip True key 910.0
+9200 05   Still in wonder camera offset 0.0 skin False grip True key 910.0
+9288 05   Still in wonder camera offset 0.0 skin False grip True key 910.0
+Max whale transform and phase errors [0.018311368306475728, 7.139503495068311e-07]
+Geometry 33018845 faces
+Peak grip timing error in frames 5.493164061931566e-05
+Embedded hand animation checked 214778 vertices x 92 poses, tested triangles 47872
+Hand vs main hoop over 92 frames []
+Validation complete
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

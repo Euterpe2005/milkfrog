@@ -1,0 +1,8 @@
+Mistfall-Cinema.mp4 887489397 bytes, fast start
+SHA256 e3a6ba38a2390d73c0a120e78931db902860c5932030069a5e79bd65503f3d52
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160, 36458 kb/s, 48 fps, 48 tbr, 12288 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 227 kb/s (default)
+11 chapter names and boundaries verified, max tolerance 0.5 ms, duration 193.5
+song.wav 9287680 stereo frames at 48 kHz
+River.wav 9288000 stereo frames at 48 kHz
+Container checks complete

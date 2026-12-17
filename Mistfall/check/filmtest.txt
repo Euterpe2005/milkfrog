@@ -1,0 +1,26 @@
+Mistfall-Cinema.mp4 decoded 480
+Mistfall-Cinema.mp4 decoded 960
+Mistfall-Cinema.mp4 decoded 1440
+Mistfall-Cinema.mp4 decoded 1920
+Mistfall-Cinema.mp4 decoded 2400
+Mistfall-Cinema.mp4 decoded 2880
+Mistfall-Cinema.mp4 decoded 3360
+Mistfall-Cinema.mp4 decoded 3840
+Mistfall-Cinema.mp4 decoded 4320
+Mistfall-Cinema.mp4 decoded 4800
+Mistfall-Cinema.mp4 decoded 5280
+Mistfall-Cinema.mp4 decoded 5760
+Mistfall-Cinema.mp4 decoded 6240
+Mistfall-Cinema.mp4 decoded 6720
+Mistfall-Cinema.mp4 decoded 7200
+Mistfall-Cinema.mp4 decoded 7680
+Mistfall-Cinema.mp4 decoded 8160
+Mistfall-Cinema.mp4 decoded 8640
+Mistfall-Cinema.mp4 decoded 9120
+Frames 9288 required 9288
+Timestamps 9288 (array([256]), array([9287]))
+largest visual cuts [(384, 18.06), (1568, 18.06), (1569, 17.94), (1567, 17.79), (1570, 17.76), (385, 17.67), (1571, 17.64), (1572, 17.6), (1566, 17.57), (383, 17.51), (1573, 17.46), (1576, 17.44), (1577, 17.39), (1574, 17.38), (1575, 17.37), (1565, 17.23), (1564, 17.12), (5589, 17.11), (5588, 17.1), (5587, 17.07), (1563, 17.06), (5586, 17.03)] repeats [2] brightness 0.0 142.0419921875
+audio 193.51466666666667 stereo RMS [0.17842321 0.1618768 ] peak 0.9550171
+mix correlation 0 0.9997
+mix correlation 4644 0.9998
+mix correlation 9188 0.9994

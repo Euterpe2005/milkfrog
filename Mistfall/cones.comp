@@ -1,0 +1,50 @@
+#version 430
+// Integrate radiance in widening cones through the static world-space grid.
+layout(local_size_x=64) in;
+layout(std430,binding=2) readonly buffer Positions { vec4 probe[]; };
+layout(std430,binding=3) writeonly buffer Result { uint rgba[]; };
+uniform int offset, sampleCount, count;
+uniform sampler3D field;
+uniform vec3 origin, density;
+uniform float cell;
+vec3 trace(vec3 pos,vec3 ray){
+ float t=1.41, occlusion=0.,glow=0.,remaining=1.;
+ for(int step=0;step<10;step++){
+  float diameter=max(1.,t*.64);
+  vec3 xyz=(pos-origin+ray*t*cell)*density;
+  if(any(lessThan(xyz,vec3(.0)))||any(greaterThan(xyz,vec3(1.))))break;
+  vec2 value=textureLod(field,xyz,log2(diameter)).rg;
+  float amount=clamp(value.r*diameter*.736,0.,1.);
+  glow+=value.g*remaining*diameter*.87/(1.+.57*cell*t*cell*t);
+  occlusion+=amount*remaining*exp(-.074*t);
+  remaining*=1.-amount;
+  if(remaining<.036)break;
+  t+=diameter*.844;
+ }
+ return vec3(occlusion,1.-remaining,glow);
+}
+void main(){
+ int i=int(gl_GlobalInvocationID.x)+offset;
+ if(i>=count)return;
+ vec3 point=probe[2*i].xyz;
+ vec3 normal=probe[2*i+1].xyz;
+ if(dot(normal,normal)<.0001)normal=vec3(0.,0.,1.);
+ vec3 sum=vec3(0),weight=vec3(0);
+ vec2 warm=vec2(0.);
+ for(int j=0;j<sampleCount;++j){
+  float z=1.-2.*(float(j)+.5)/float(sampleCount);
+  float a=float(j)*2.39996323+.1438;
+  float r=sqrt(max(0.,1.-z*z));
+  vec3 ray=vec3(cos(a)*r,sin(a)*r,z);
+  float nl=dot(normal,ray);
+  vec3 w=vec3(max(0.,nl),max(0.,-nl),max(0.,z));
+  vec3 result=trace(point+normal*sign(nl)*(.546*cell),ray);
+  sum+=w*result.xxy;
+  weight+=w;
+  warm+=w.xy*result.z;
+ }
+ vec3 occ=sum/max(weight,vec3(.0001));
+ warm=warm/max(weight.xy,vec2(.0001));
+ float bright=min(1.,max(warm.x,warm.y));
+ rgba[i]=packUnorm4x8(vec4(min(occ.x,occ.y),occ.z,sqrt(bright),max(occ.x,occ.y)));
+}

@@ -1,0 +1,16 @@
+00:00.640  blend            | Read blend: "D:\code\milkfrog\Tide\cache\Pose.blend"
+['Mallow • continuous skin', 'Rim', 'Iris', 'Pupil', 'Rim.001', 'Iris.001', 'Pupil.001', 'Smile', 'Tongue']
+vertex check 144 max errors so far [0. 0.]
+vertex check 288 max errors so far [0. 0.]
+vertex check 432 max errors so far [0. 0.]
+vertex check 576 max errors so far [0. 0.]
+vertex check 720 max errors so far [0. 0.]
+vertex check 864 max errors so far [0. 0.]
+vertex check 1488 max errors so far [0. 0.]
+vertex check 1632 max errors so far [0. 0.]
+vertex check 1776 max errors so far [0. 0.]
+Compared all 1344 active poses, max position / normal error [0. 0.]
+Validated 215296 vertices
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

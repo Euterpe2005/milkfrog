@@ -1,0 +1,19 @@
+MISTFALL     /    tracking audit from decoded 256 x 144 luma
+Motion uses spatial gradients on a 16 x 9 grid, excluding low-contrast windows.
+Speed is typical motion per frame. Change is the median local vector change.
+Values are relative diagnostics in analysis pixels, not true optical velocities.
+
+Section                  Frames        Valid   Speed    Change   P99       Peak
+Cave                    0049-0293      243    0.544     0.302     0.371     0.408 at 0289
+Door and reveal         0279-0742      462    0.597     0.233     0.437     0.558 at 0398
+Whale over falls        0742-1044      301    0.721     0.335     0.427     0.441 at 1015
+City flight             1044-2369     1324    0.527     0.273     0.381     0.423 at 1565
+Lake                    2401-3707     1305    0.559     0.228     0.445     0.482 at 3587
+Town                    3745-4863     1117    0.474     0.214     0.296     0.318 at 3964
+Moon garden             4897-6059     1161    0.593     0.228     0.426     0.464 at 4968
+Mountain                6097-7397     1299    0.482     0.224     0.560     0.695 at 6365
+Whale in clouds         7441-8444     1002    0.286     0.098     0.252     0.303 at 8199
+Matched transfer        8433-8505       71    0.362     0.224     0.301     0.301 at 8494
+Return                  8494-9042      547    0.267     0.161     0.246     0.264 at 8495
+Look back               9043-9240      196    0.512     0.088     0.186     0.195 at 9060
+Frames analysed 9288

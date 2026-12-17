@@ -1,0 +1,2 @@
+cranes 97536 146688
+Approximate minimum margin to sampled skin 0.34512394176986233 (np.int64(0), np.int64(25)) 8124.0

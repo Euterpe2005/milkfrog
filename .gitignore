@@ -1,0 +1,22 @@
+# 大文件：超过 GitHub 100 MB 单文件上限，只留在本机
+*.blend
+*.blend1
+*.mp4
+*.mov
+
+# 音频：含受版权保护的原曲，仓库公开，不上传
+*.wav
+*.mp3
+*.flac
+
+# 生成或输入数据缓存（体积大，只留在本机）
+**/cache/
+*.npz
+*.npy
+*.bin
+*.ffmeta
+
+# 第三方依赖与 Python 缓存
+UHD/tools/
+__pycache__/
+*.pyc

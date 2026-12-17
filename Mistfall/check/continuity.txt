@@ -1,0 +1,46 @@
+MISTFALL    /    3840 x 2160    /    48 fps    /    decoded colour and motion
+Frames numbered from 1. Picture statistics sampled from each decoded frame at 256 x 144.
+RGB step is the greatest change of a frame-mean channel on a scale of 0-255.
+Reversal measures the part of this change undone on the next frame.
+Tile reversal averages the same measurement on 16 x 16 tiles and all three channels.
+MAD/median = mean absolute adjacent pixel difference / 13-frame rolling median.
+Ratio excludes one second at each end of the film to avoid the fades.
+
+Earlier export
+  Picture           0049..9240    mean RGB step 46.094 @ 0313   reversal  2.161 @ 1609   tile reversal  2.766 @ 9072   MAD/median 0.471 to 5.203
+  Door              0278..0637    mean RGB step 46.094 @ 0313   reversal  1.053 @ 0373   tile reversal  1.940 @ 0405   MAD/median 0.471 to 5.203
+  Daybreak whale    0742..1044    mean RGB step  1.933 @ 1021   reversal  0.865 @ 0761   tile reversal  0.981 @ 1041   MAD/median 0.947 to 1.077
+  Whale migration   7441..9042    mean RGB step 16.656 @ 8809   reversal  1.803 @ 8809   tile reversal  0.969 @ 8809   MAD/median 0.808 to 2.634
+  Valley match      8445..8494    mean RGB step  5.315 @ 8453   reversal  0.624 @ 8484   tile reversal  0.673 @ 8477   MAD/median 0.975 to 1.063
+  Peak mean RGB step including head and tail fades 46.0938
+  Unchanged adjacent frames in active picture 0
+Review cut after
+  Picture           0049..9240    mean RGB step  4.176 @ 6078   reversal  0.744 @ 6710   tile reversal  0.682 @ 1434   MAD/median 0.831 to 1.305
+  Door              0278..0637    mean RGB step  2.607 @ 0303   reversal  0.662 @ 0391   tile reversal  0.589 @ 0383   MAD/median 0.831 to 1.097
+  Daybreak whale    0742..1044    mean RGB step  1.417 @ 1020   reversal  0.351 @ 1039   tile reversal  0.502 @ 1039   MAD/median 0.906 to 1.077
+  Whale migration   7441..9042    mean RGB step  0.918 @ 7441   reversal  0.308 @ 8217   tile reversal  0.397 @ 8492   MAD/median 0.875 to 1.305
+  Valley match      8445..8494    mean RGB step  0.800 @ 8494   reversal  0.246 @ 8469   tile reversal  0.397 @ 8492   MAD/median 0.963 to 1.118
+  Peak mean RGB step including head and tail fades 4.1762
+  Unchanged adjacent frames in active picture 0
+
+Moving camera overlaps, including two guard frames on either side
+Start  End    Length   Peak RGB step   Peak reversal   MAD/median range
+0294   0312     19          2.607           0.241        0.831 to  1.078
+0391   0405     15          2.414           0.662        0.910 to  1.032
+0478   0497     20          2.574           0.327        0.950 to  1.017
+2370   2400     31          3.182           0.308        0.862 to  1.239
+3708   3744     37          1.325           0.167        0.981 to  1.053
+4864   4896     33          1.077           0.319        0.986 to  1.022
+5249   5280     32          1.173           0.177        0.984 to  1.013
+5641   5664     24          2.787           0.110        0.992 to  1.008
+5830   5856     27          1.566           0.259        0.978 to  1.040
+6060   6096     37          4.176           0.571        0.927 to  1.029
+6321   6348     28          1.997           0.354        0.978 to  1.018
+6551   6576     26          2.182           0.480        0.980 to  1.053
+6925   6948     24          1.652           0.689        0.990 to  1.010
+7398   7440     43          3.220           0.100        0.851 to  1.305
+8445   8493     49          0.800           0.246        0.963 to  1.118
+9043   9072     30          3.091           0.094        0.973 to  1.050
+
+Review flags (ratio outside 0.55..1.60, step > 5 or reversal > 1.25) 0
+All active video frames show a decoded change.

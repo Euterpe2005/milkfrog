@@ -1,0 +1,29 @@
+Frames 1573 travel 146.40585409223337 max step 0.21937795396407528 test radius 0.21968897698203765
+palace 818968 near frames []
+meridian 708848 near frames []
+ridge 1125392 near frames []
+cascades 2364408 near frames []
+wild 723852 near frames []
+horizon 295680 near frames []
+harbour 2588546 near frames []
+quays 415844 near frames []
+canal 48000 near frames []
+soundings 946056 near frames []
+green-soundings 234455 near frames []
+Frames 1344 travel 104.60250630028227 max step 0.11149734476521116 test radius 0.16574867238260557
+lake 1681564 near frames []
+green-lake 374485 near frames []
+Frames 1152 travel 57.85308110262133 max step 0.07265802757068349 test radius 0.14632901378534174
+market 2565460 near frames []
+green-market 161745 near frames []
+Frames 1200 travel 51.56634702105769 max step 6.96633285944709 test radius 0.1441145807458657
+gardenlake 4838738 near frames []
+green-gardenlake 198215 near frames []
+petalraft 149446 near frames []
+Frames 1344 travel 122.59124886221647 max step 12.775322327487913 test radius 0.16874530544056887
+pilgrimage 1816364 near frames []
+green-pilgrimage 394455 near frames []
+silverspray 2364408 near frames []
+Frames 1004 travel 74.45242939824274 max step 0.10808081467469803 test radius 0.164040407337349
+cloudsea 1414016 near frames []
+green-cloudsea 404165 near frames []

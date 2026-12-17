@@ -1,0 +1,84 @@
+#version 430
+// Deterministic hemisphere visibility, nearest-hit distance and emissive bounce.
+// All inputs are static world-space positions. No random stream runs at playback.
+layout(local_size_x=64) in;
+struct Box { vec4 low,high; };
+struct Face { vec4 a,u,v; };
+layout(std430,binding=0) readonly buffer Boxes { Box box[]; };
+layout(std430,binding=1) readonly buffer Triangles { Face surface[]; };
+layout(std430,binding=2) readonly buffer Samples { vec4 surfacePoint[]; };
+layout(std430,binding=3) writeonly buffer Result { uint rgba[]; };
+uniform int offset, sampleCount, nodes, count, nFace, cluster;
+uniform float reach, bias;
+bool hitBox(int index, vec3 origin, vec3 inv, float bound){
+ vec3 a = (box[index].low.xyz - origin) * inv;
+ vec3 b = (box[index].high.xyz - origin) * inv;
+ vec3 m = min(a,b), M=max(a,b);
+ return max(0.,max(max(m.x,m.y),m.z)) <= min(bound,min(min(M.x,M.y),M.z));
+}
+vec2 trace(vec3 origin, vec3 direction){
+ int deferred[28];
+ int top=0, node=1;
+ vec3 inv=1./direction;
+ float closest=reach, emission=0.;
+ while(true){
+  if(hitBox(node,origin,inv,closest)){
+   if(node<nodes){
+    int child=node*2;
+    deferred[top++]=child+1;
+    node=child;
+    continue;
+   }
+   int first=(node-nodes)*cluster;
+   for(int f=first;f<min(nFace,first+cluster);++f){
+    Face obj=surface[f];
+    vec3 p=cross(direction,obj.v.xyz);
+    float det=dot(obj.u.xyz,p);
+    if(abs(det)<1.e-10)continue;
+    vec3 h=origin-obj.a.xyz;
+    float u=dot(h,p)/det;
+    if(u<0. || u>1.)continue;
+    vec3 q=cross(h,obj.u.xyz);
+    float v=dot(direction,q)/det;
+    if(v<0. || u+v>1.)continue;
+    float t=dot(obj.v.xyz,q)/det;
+    if(t>bias && t<closest){
+     closest=t;emission=obj.a.w;
+    }
+   }
+  }
+  if(top==0)break;
+  node=deferred[--top];
+ }
+ return vec2(closest,emission);
+}
+void main(){
+ int i=int(gl_GlobalInvocationID.x)+offset;
+ if(i>=count)return;
+ vec3 origin=surfacePoint[2*i].xyz;
+ vec3 normal=surfacePoint[2*i+1].xyz;
+ if(dot(normal,normal)<.00001)normal=vec3(0,0,1);
+ vec3 sum=vec3(0),weight=vec3(0);
+ vec2 warm=vec2(0.);
+ for(int j=0;j<sampleCount;++j){
+  float z=1.-2.*(float(j)+.5)/float(sampleCount);
+  float a=float(j)*2.39996323+.1438;
+  float r=sqrt(max(0.,1.-z*z));
+  vec3 ray=vec3(cos(a)*r,sin(a)*r,z);
+  float nl=dot(normal,ray);
+  vec3 w=vec3(max(0.,nl),max(0.,-nl),max(0.,z));
+  vec2 result=trace(origin+normal*sign(nl)*(.53*bias),ray);
+  float t=result.x, x=t/reach;
+  float nearShade=exp2(-x*8.3)*(1.-x);
+  float block=(1.-x)*(1.-.62*x);
+  sum+=w*vec3(nearShade,nearShade,block);
+  weight+=w;
+  warm+=w.xy*result.y/(1.+1.26*t*t);
+ }
+ vec3 occ=sum/max(weight,vec3(.0001));
+ warm=warm/max(weight.xy,vec2(.0001));
+ float bright=min(1.,max(warm.x,warm.y));
+ float local=min(occ.x,occ.y);
+ float enclosed=max(occ.x,occ.y);
+ rgba[i]=packUnorm4x8(vec4(local,occ.z,sqrt(bright),enclosed));
+}

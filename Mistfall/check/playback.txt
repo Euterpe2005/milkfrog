@@ -1,0 +1,17 @@
+Local FFmpeg software decode of the published master
+9288 frames. No dropped or duplicated timestamps. No decoder errors.
+
+Integrated loudness:
+    I:         -12.9 LUFS
+    Threshold: -23.2 LUFS
+
+
+  Loudness range:
+    LRA:         7.4 LU
+    Threshold: -33.1 LUFS
+    LRA low:   -17.2 LUFS
+    LRA high:   -9.8 LUFS
+
+
+  True peak:
+    Peak:       -0.4 dBFS

@@ -1,0 +1,41 @@
+#version 430
+in vec2 uv;
+out vec4 color;
+uniform sampler3D vapor;
+vec3 sun=normalize(vec3(-.207,1.,.168));
+float f(vec3 p){
+ float a=textureLod(vapor,p*.01,0).r;
+ a+=.48*textureLod(vapor,p*.024,0).r;
+ a+=.21*textureLod(vapor,p*.055,0).r;
+ a+=.10*textureLod(vapor,p*.126,0).r;
+ a+=.048*textureLod(vapor,p*.3,0).r;
+ return a;
+}
+float density(vec3 p){
+ return max(0.,f(p)-.865-.03*abs(p.z-5.)-.012*(p.z-5.)*(p.z-5.));
+}
+void main(){
+ vec3 ray=normalize(vec3((uv.x-.5)*2.36,1.,(uv.y-.5)*1.54));
+ float d=length(ray-sun),h=max(0.,ray.z);
+ vec3 sky=mix(vec3(1.,.69,.41),vec3(.085,.32,.59),smoothstep(.0,.54,h));
+ sky+=vec3(1.,.46,.09)*(.107/(d+.04)+1.88*exp(-d*10.));
+ vec4 vol=vec4(0);
+ if(h>.035)for(int i=0;i<78;i++){
+  float t=(1.8+float(i)*.086)/h;
+  vec3 p=ray*t+vec3(37,15,0);
+  float a=density(p);
+  if(a>0.){
+   float sh=density(p+sun*.46)+density(p+sun*1.28)*.76+density(p+sun*3.)*.62;
+   vec3 c=mix(vec3(.19,.168,.26),vec3(.73,.426,.291),clamp(.39+p.z*.044-a,0.,1.));
+   c+=vec3(1.65,.91,.43)*exp(-sh*5.)*(.7+1.8*exp(-d*6.));
+   c=mix(c,sky,smoothstep(25.,105.,t)*.66);
+   float op=1.-exp(-a*.39/h);
+   vol+=vec4(c,1.)*op*(1.-vol.a);
+  }
+  if(vol.a>.992)break;
+ }
+ vec3 rgb=sky*(1.-vol.a)+vol.rgb;
+ rgb+=vec3(1.,.66,.28)*(.023/(d+.008)+exp(-d*d*130.)*.95);
+ rgb+=vec3(8.,6.,3.2)*(1.-smoothstep(.021,.0216,d))*(1.-vol.a*.8);
+ color=vec4(rgb,1.);
+}

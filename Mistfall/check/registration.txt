@@ -1,0 +1,7 @@
+Handoff 49 frames, 4488 vertices x 3 shutter positions, max offset in UHD pixels 0.006518012790186496
+Daybreak whale world speed range 3.697 3.771 minimum movement/frame 0.07702
+Daybreak centre screen displacement (px/frame), percentiles 0/10/50/90/100 [ 0.1596  4.9596  9.438  26.2134 26.6921]
+Returning whale world speed range 1.1458 2.3083 minimum movement/frame 0.023871
+Returning centre screen displacement (px/frame), percentiles 0/10/50/90/100 [0.024  0.2258 1.3283 2.0012 2.4484]
+Stroke phase advance, rad/s 1.3634 1.4941
+Stroke phase advance, rad/s 1.3098 1.4941
