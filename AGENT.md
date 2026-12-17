@@ -6,6 +6,8 @@
 
 - **当前版本 Mistfall《门后云海》**，已完成交付。先看 [正片](Mistfall-Cinema.mp4)、[分镜与时间码](preview/Mistfall-Cinema-Contact.jpg)、[Blender 工程](Mistfall.blend)，再读 [Mistfall/README.md](Mistfall/README.md)（制作说明、章节表、重建命令）。根目录 [说明.md](说明.md) 是面向用户的观看入口。
 - 正片 9,288 帧、193.5 秒，3840 × 2160、48 fps、H.264 High、AAC 立体声 48 kHz，含 11 个章节标记。配乐是六三四 Musashi《ヒナタvsネジ》全长原速，混音为 `Mistfall/River.wav`，工程内也打包了音轨。
+- 2026-12-17 起，`Mistfall-Cinema.mp4` 是**加了内嵌封面的版本**：音视频数据与渲染原片完全相同（MD5 一致），只用 FFmpeg 复制流的方式多写入一张封面 `preview/Mistfall-Cover.jpg`（第 9036 帧：奶蛙背影、日轮门、天鲸、双瀑）。无封面的原片已删除。`rebuild.py film` 产出的候选片不带封面，需要的话用同样的方法补上（`-map 0:v:0 -map 0:a:0 -map 1:0 -c copy -disposition:v:1 attached_pic -map_chapters 0 -movflags +faststart`）。
+- 手机相册和微信不读内嵌封面，缩略图取第一帧；正片是从全黑淡入的，所以在手机上缩略图是黑的。用户已决定不为此改片头、不重新渲染。
 - 上一个会话（GPT）完成 Mistfall 后额度用尽，用户对成片的反馈**尚未记录**。继续迭代前先问用户看片意见，新版本另起目录和文件名，不要覆盖 `Mistfall-Cinema.mp4` 和 `Mistfall.blend`。
 - 旧版 Tide、Opal、Horizon、River of Light、CloudSea 的成片和 .blend（Tide.blend、Opal.blend、各 *-4K.mp4、RiverOfLight.*、final_frames、archive 等）**已从本机删除**。它们的脚本目录仍在，因为 Mistfall 依赖其中的数据。旧版 README 里引用这些文件的命令已不能直接运行。
 
