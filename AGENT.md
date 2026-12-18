@@ -4,7 +4,7 @@
 
 ## 先看当前进度
 
-- **当前版本 Mistfall《门后云海》**，已完成交付。先看 [正片](Mistfall-Cinema.mp4)、[分镜与时间码](preview/Mistfall-Cinema-Contact.jpg)、[Blender 工程](Mistfall.blend)，再读 [Mistfall/README.md](Mistfall/README.md)（制作说明、章节表、重建命令）。根目录 [说明.md](说明.md) 是面向用户的观看入口。
+- **当前版本 Mistfall《门后云海》**，已完成交付。先看 [正片](Mistfall-Cinema.mp4)、[分镜与时间码](preview/Mistfall-Cinema-Contact.jpg)、[Blender 工程](Mistfall.blend)，再读 [Mistfall/README.md](Mistfall/README.md)（制作说明、章节表、重建命令）。根目录 [README.md](README.md) 是面向用户的观看入口。
 - 正片 9,288 帧、193.5 秒，3840 × 2160、48 fps、H.264 High、AAC 立体声 48 kHz，含 11 个章节标记。配乐是六三四 Musashi《ヒナタvsネジ》全长原速，混音为 `Mistfall/River.wav`，工程内也打包了音轨。
 - 2026-12-17 起，`Mistfall-Cinema.mp4` 是**加了内嵌封面的版本**：音视频数据与渲染原片完全相同（MD5 一致），只用 FFmpeg 复制流的方式多写入一张封面 `preview/Mistfall-Cover.jpg`（第 9036 帧：奶蛙背影、日轮门、天鲸、双瀑）。无封面的原片已删除。`rebuild.py film` 产出的候选片不带封面，需要的话用同样的方法补上（`-map 0:v:0 -map 0:a:0 -map 1:0 -c copy -disposition:v:1 attached_pic -map_chapters 0 -movflags +faststart`）。
 - 手机相册和微信不读内嵌封面，缩略图取第一帧；正片是从全黑淡入的，所以在手机上缩略图是黑的。用户已决定不为此改片头、不重新渲染。
@@ -27,7 +27,7 @@
 ```text
 milkfrog/
 ├── AGENT.md                     本交接文件
-├── 说明.md                      Mistfall 观看入口
+├── README.md                    Mistfall 观看入口（GitHub 首页显示）
 ├── Mistfall-Cinema.mp4          当前正片（约 850 MB）
 ├── Mistfall.blend               当前工程（约 1.1 GB）：角色绑定、92 个握环形态键、相机、布景、鲸群、锦鲤、音轨
 ├── Horizon.blend                角色建模源头，Pearl/Opal/Tide 链条的起点，不可删
@@ -99,6 +99,6 @@ python -B Mistfall/rebuild.py project    # 另存 Mistfall-Edit.blend 并回读�
 
 远端为 https://github.com/Euterpe2005/milkfrog（**公开仓库**），只同步源码和文档，规则见 `.gitignore`：
 
-- 同步：`*.py`、`*.glsl`、`*.comp`、各 README、`AGENT.md`、`说明.md`、`Mistfall/check/*.txt`、`preview/*.jpg`、`source/reference.jpg` 等小文件。
+- 同步：`*.py`、`*.glsl`、`*.comp`、各 README、`AGENT.md`、根目录 `README.md`、`Mistfall/check/*.txt`、`preview/*.jpg`、`source/reference.jpg` 等小文件。
 - 不同步：`*.blend`、`*.mp4`（超过 GitHub 100 MB 单文件上限）；所有 `*.wav`（含受版权保护的原曲选段，仓库公开）；`cache/` 目录及 `*.npz`、`*.npy`、`*.bin` 数据（体积大，约 1 GB）；`UHD/tools`（第三方 ModernGL，可用 pip 安装）；`__pycache__`。
 - 因此克隆仓库**不能直接重建影片**，大文件和缓存只在本机 `D:\code\milkfrog`。需要异地备份时用网盘或私有存储，不要推到公开仓库。
